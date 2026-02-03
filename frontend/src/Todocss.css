@@ -1,0 +1,173 @@
+/* Todo.css */
+
+/* Body container */
+.todo-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(to bottom right, #4f46e5, #8b5cf6); /* Indigo to purple */
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.todo-container h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 24px;
+}
+
+/* Card for adding todo */
+.todo-card {
+  background-color: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  margin-bottom: 24px;
+}
+
+/* Card heading */
+.todo-card h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+/* Inputs */
+.todo-card input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.todo-card input:focus {
+  border-color: #6366f1; /* Indigo */
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.3);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 8px 0;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.add-btn {
+  background-color: #4f46e5; /* Indigo */
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #4338ca;
+}
+
+/* Messages */
+.message {
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+}
+
+.message-success {
+  color: #16a34a; /* Green */
+}
+
+.message-error {
+  color: #dc2626; /* Red */
+}
+
+/* Todo list */
+.todo-list {
+  width: 100%;
+  max-width: 400px;
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Todo text */
+.todo-text p {
+  margin: 0;
+}
+
+.todo-text .task {
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.todo-text .time {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Edit inputs */
+.todo-edit input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  outline: none;
+}
+
+/* Action buttons */
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.edit-btn {
+  background-color: #facc15; /* Yellow */
+}
+
+.edit-btn:hover {
+  background-color: #eab308;
+}
+
+.save-btn {
+  background-color: #16a34a; /* Green */
+}
+
+.save-btn:hover {
+  background-color: #15803d;
+}
+
+.delete-btn {
+  background-color: #dc2626; /* Red */
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
